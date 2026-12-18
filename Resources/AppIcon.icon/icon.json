@@ -1,0 +1,31 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.05800,0.06200,0.07000,1.00000"
+  },
+  "groups": [
+    {
+      "name": "Shell",
+      "layers": [
+        {
+          "image-name": "Prompt.svg",
+          "name": "Prompt",
+          "glass": true,
+          "fill": {
+            "automatic-gradient": "extended-srgb:0.98000,0.98500,1.00000,1.00000"
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.30
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": ["macOS"]
+  }
+}
